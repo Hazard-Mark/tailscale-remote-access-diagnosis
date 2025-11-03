@@ -4,7 +4,7 @@ Diagnosing Remote Access Failure While Offsite Using Tailscale
 
 Title
 ----------------
-Diagnosing Tailscale Remote Access Issues While Away From Home
+Diagnosing Tailscale Remote Access Issues While Offsite
 
 ----------------
 Summary
