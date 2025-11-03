@@ -56,3 +56,9 @@ Make sure remote access services are testable BEFORE leaving local network.
 Create baseline checklist for remote access readiness.
 Always verify open ports + allowed services before trusting tunnel access.
 Build automation to alert if server services go offline.
+
+### Tools Used in This Troubleshooting Attempt
+- Tailscale mobile app
+- Tailscale admin panel (web)
+- Ping testing
+- IP direct access testing
